@@ -1,0 +1,7 @@
+sprint_one:
+  name: Sprint 1
+  project: project_one
+
+sprint_two:
+  name: Sprint 2
+  project: project_one
